@@ -1,0 +1,2 @@
+-- Le tabelle vengono create da src/Database/Tables.php tramite dbDelta all'attivazione.
+-- Questo file è solo di riferimento.
